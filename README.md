@@ -1,14 +1,8 @@
 <div align="center">
 
-<img src="assets/rocket-banner.svg" alt="Aishwarya Singh banner" width="100%"/>
+<img src="assets/pixel-banner.svg" alt="Aishwarya Singh" width="100%"/>
 
 <br/>
-
-<img src="assets/profile.jpg" alt="Aishwarya Singh" width="150" style="border-radius:50%"/>
-
-### Hi, I'm Aishwarya 👋
-
-B.Tech CSE (2027) at Amity University Uttar Pradesh · building towards AI Engineering
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-F48FB1?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aishwarya-singh-as/)
 [![IEEE Paper](https://img.shields.io/badge/IEEE-Published_Paper-F06292?style=for-the-badge&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/abstract/document/11648102)
