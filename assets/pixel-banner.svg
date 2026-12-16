@@ -805,7 +805,7 @@
 <rect x="246" y="175" width="7.4" height="7.4" rx="1.6" fill="#C2185B" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.74s" dur="0.35s" fill="freeze"/></rect>
 <rect x="282" y="175" width="7.4" height="7.4" rx="1.6" fill="#C2185B" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.92s" dur="0.35s" fill="freeze"/></rect>
 <text x="30" y="232" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#8E2450">ML researcher · Full-stack dev · Future AI Engineer</text>
-<text x="30" y="262" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#B03A67">B.Tech CSE (2027) · Amity University UP · IEEE published</text>
+<text x="30" y="262" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#B03A67">B.Tech CSE (2027) · CGPA 9.27 · Published at ICETM 2026</text>
 <text x="30" y="308" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#B03A67">Less</text>
 <rect x="62" y="298" width="10" height="10" rx="2" fill="#FADCE8"/>
 <rect x="76" y="298" width="10" height="10" rx="2" fill="#F8BBD0"/>

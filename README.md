@@ -5,7 +5,7 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-F48FB1?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aishwarya-singh-as/)
-[![IEEE Paper](https://img.shields.io/badge/IEEE-Published_Paper-F06292?style=for-the-badge&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/abstract/document/11648102)
+[![Research Paper](https://img.shields.io/badge/ICETM_2026-Published_Paper-F06292?style=for-the-badge&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/abstract/document/11648102)
 
 <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=20&duration=2800&pause=900&color=D6336C&center=true&vCenter=true&width=700&height=40&lines=Building+towards+AI+Engineering+%F0%9F%9A%80;IEEE-published+ML+researcher;Full-stack+dev+%C2%B7+Flask+%C2%B7+React+%C2%B7+Node;Open+to+AI+%2F+ML+roles" alt="typing intro"/>
 
@@ -17,7 +17,7 @@
 
 ## 👩‍💻 About
 
-Third-year **B.Tech CSE** student at Amity University UP (2027), working towards **AI Engineering**: strong software foundations first, then ML systems. I publish research, build full-stack apps, and care about models that hold up outside a notebook.
+Final-year **B.Tech CSE** student at Amity University UP (2027), working towards **AI Engineering**: strong software foundations first, then ML systems. I publish research, build full-stack apps, and care about models that hold up outside a notebook.
 
 ---
 
@@ -29,12 +29,12 @@ Third-year **B.Tech CSE** student at Amity University UP (2027), working towards
 
 ## 🚀 Impact
 
-<!-- IMPACT_PLACEHOLDER: resume ke numbers aane ke baad yahan bharenge -->
-
-- 📄 Published an **IEEE research paper** on winter road disruption prediction using **Random Forest + LSTM**
-- 📊 **4 Bloomberg certifications**
-- 🌍 Studied across **Birkbeck, University of London** and **Fairleigh Dickinson University, New Jersey**
-- 🔬 Researching **CompoundShield**, an AI framework for war, climate and civilian displacement
+- 📄 **Published at ICETM 2026 (Long Island, New York):** Random Forest + LSTM on 5 years of Met Office data to forecast London winter road disruption. Threshold tuning lifted **recall from 12% to 71% at 94.1% accuracy**; LSTM test **RMSE 8.72** (baseline 8.98)
+- 🏆 **Led a 6-member team** through Smart India Hackathon's national elimination and shipped AyurSetu in a **36-hour sprint**
+- 🛡️ **GuardianMesh:** real-time phishing detection for URLs and emails, **90%+ classification confidence**, built solo in 4 weeks
+- 🏢 **IOCL (Indane) Technology and CRM Analyst Intern:** found **3+ bottlenecks**, report taken up by divisional leadership
+- 🎓 **CGPA 9.27/10** · 3 Continent Program across **Birkbeck, University of London** and **Fairleigh Dickinson University, NJ**
+- 📜 **4 Bloomberg certifications** · CCNA: Introduction to Networks
 
 ---
 
@@ -48,8 +48,25 @@ Third-year **B.Tech CSE** student at Amity University UP (2027), working towards
 
 ---
 
+## 🧪 Projects
+
+| Project | What it is |
+|---|---|
+| **GuardianMesh** | Real-time phishing detection (URL + email) with an ML anomaly-detection core and a threat-history dashboard |
+| **AyurSetu** | SIH team project: cloud platform for Ayurvedic dietitians, combining patient management, scheduling and nutrient analysis |
+| **Mental Wellness App** | React.js prototype with mood tracking and guided exercises, built in a 24-hour hackathon (CyberCup 2024) |
+| **Transformer Research Report** | 15+ page report comparing BERT, GPT and other transformer architectures |
+
+*Repositories are being added as each project's source is cleaned up and verified.*
+
+---
+
 ## 🛠️ Tech Stack
 
+![Java](https://img.shields.io/badge/Java-F8BBD0?style=flat-square&logo=openjdk&logoColor=8E2450)
+![C++](https://img.shields.io/badge/C++-F8BBD0?style=flat-square&logo=cplusplus&logoColor=8E2450)
+![JavaScript](https://img.shields.io/badge/JavaScript-F8BBD0?style=flat-square&logo=javascript&logoColor=8E2450)
+![MySQL](https://img.shields.io/badge/MySQL-F8BBD0?style=flat-square&logo=mysql&logoColor=8E2450)
 ![Python](https://img.shields.io/badge/Python-F8BBD0?style=flat-square&logo=python&logoColor=8E2450)
 ![Flask](https://img.shields.io/badge/Flask-F8BBD0?style=flat-square&logo=flask&logoColor=8E2450)
 ![React](https://img.shields.io/badge/React-F8BBD0?style=flat-square&logo=react&logoColor=8E2450)
