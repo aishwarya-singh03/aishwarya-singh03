@@ -7,7 +7,17 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-F48FB1?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aishwarya-singh-as/)
 [![IEEE Paper](https://img.shields.io/badge/IEEE-Published_Paper-F06292?style=for-the-badge&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/abstract/document/11648102)
 
+<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=20&duration=2800&pause=900&color=D6336C&center=true&vCenter=true&width=700&height=40&lines=Building+towards+AI+Engineering+%F0%9F%9A%80;IEEE-published+ML+researcher;Full-stack+dev+%C2%B7+Flask+%C2%B7+React+%C2%B7+Node;Open+to+AI+%2F+ML+roles" alt="typing intro"/>
+
+<img src="assets/rocket-strip.svg" alt="contribution strip" width="100%"/>
+
 </div>
+
+---
+
+## 👩‍💻 About
+
+Third-year **B.Tech CSE** student at Amity University UP (2027), working towards **AI Engineering**: strong software foundations first, then ML systems. I publish research, build full-stack apps, and care about models that hold up outside a notebook.
 
 ---
 
@@ -30,10 +40,11 @@
 
 ## 🗺️ Journey
 
-```text
-Amity University UP ──► International program ──► IEEE publication ──► Bloomberg certs ──► AI Engineer 🚀
-   (B.Tech CSE)        (Birkbeck + FDU, NJ)       (RF + LSTM)          (x4)              (placements, 2027)
-```
+<div align="center">
+
+<img src="assets/journey.svg" alt="Journey timeline" width="100%"/>
+
+</div>
 
 ---
 
