@@ -52,12 +52,12 @@ Final-year **B.Tech CSE** student at Amity University UP (2027), working towards
 
 | Project | What it is |
 |---|---|
-| **GuardianMesh** | Real-time phishing detection (URL + email) with an ML anomaly-detection core and a threat-history dashboard |
+| [**GuardianMesh**](https://github.com/aishwarya-singh03/guardianmesh) | Phishing-awareness demo: explainable heuristic URL and email detector, Streamlit dashboard with scan history, and a lexical URL feature extractor. Uses demo data; rebuilt as a clean, tested repo |
 | **AyurSetu** | SIH team project: cloud platform for Ayurvedic dietitians, combining patient management, scheduling and nutrient analysis |
 | **Mental Wellness App** | React.js prototype with mood tracking and guided exercises, built in a 24-hour hackathon (CyberCup 2024) |
 | **Transformer Research Report** | 15+ page report comparing BERT, GPT and other transformer architectures |
 
-*Repositories are being added as each project's source is cleaned up and verified.*
+*More repositories are being added as each project's source is cleaned up and verified.*
 
 ---
 
