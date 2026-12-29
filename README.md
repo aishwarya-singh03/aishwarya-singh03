@@ -31,7 +31,7 @@ Final-year **B.Tech CSE** student at Amity University UP (2027), working towards
 
 - 📄 **Published at ICETM 2026 (Long Island, New York):** Random Forest + LSTM on 5 years of Met Office data to forecast London winter road disruption. Threshold tuning lifted **recall from 12% to 71% at 94.1% accuracy**; LSTM test **RMSE 8.72** (baseline 8.98)
 - 🏆 **Led a 6-member team** through Smart India Hackathon's national elimination and shipped AyurSetu in a **36-hour sprint**
-- 🛡️ **GuardianMesh:** real-time phishing detection for URLs and emails, **90%+ classification confidence**, built solo in 4 weeks
+- 🛡️ **GuardianMesh:** explainable phishing-awareness toolkit for URLs and emails: Streamlit dashboard, CLI, evaluation and training pipeline, 66 automated tests
 - 🏢 **IOCL (Indane) Technology and CRM Analyst Intern:** found **3+ bottlenecks**, report taken up by divisional leadership
 - 🎓 **CGPA 9.27/10** · 3 Continent Program across **Birkbeck, University of London** and **Fairleigh Dickinson University, NJ**
 - 📜 **4 Bloomberg certifications** · CCNA: Introduction to Networks
@@ -52,7 +52,7 @@ Final-year **B.Tech CSE** student at Amity University UP (2027), working towards
 
 | Project | What it is |
 |---|---|
-| [**GuardianMesh**](https://github.com/aishwarya-singh03/guardianmesh) | Phishing-awareness demo: explainable heuristic URL and email detector, Streamlit dashboard with scan history, and a lexical URL feature extractor. Uses demo data; rebuilt as a clean, tested repo |
+| [**GuardianMesh**](https://github.com/aishwarya-singh03/guardianmesh) | Phishing-awareness toolkit: explainable heuristic URL and email detector, Streamlit dashboard, CLI, evaluation script and training pipeline with Kaggle dataset support. 66 tests, full project report. Uses demo data in the repo |
 | **AyurSetu** | SIH team project: cloud platform for Ayurvedic dietitians, combining patient management, scheduling and nutrient analysis |
 | **Mental Wellness App** | React.js prototype with mood tracking and guided exercises, built in a 24-hour hackathon (CyberCup 2024) |
 | **Transformer Research Report** | 15+ page report comparing BERT, GPT and other transformer architectures |
